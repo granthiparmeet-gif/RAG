@@ -45,7 +45,7 @@ Please provide a clear and helpful answer , based only on the provided informati
 model = ChatOpenAI(model="gpt-4o-mini")
 
 messages = [
-    SystemMessage(content = "You are a helpful assistant"),
+    SystemMessage(content = "You are a helpful assistant, If you dont know the answer just say I dont know"),
     HumanMessage(content=combined_input)
 
 ]
