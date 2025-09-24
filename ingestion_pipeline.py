@@ -17,7 +17,7 @@ def load_document(docs_path="docs"):
 
     loader = DirectoryLoader(
         path=docs_path,
-        glob="*.txt",
+        glob="*.txt, *.csv",
         loader_cls=TextLoader,
     )
 
